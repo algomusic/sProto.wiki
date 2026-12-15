@@ -1,14 +1,14 @@
 # Getting started with the sProto PCB
 
-The `sProto_template` sketch is a small monophonic synthesizer for the sProto PCB and an ESP32-S3 DevKit. It is a starting point for writing your own instrument in the Arduino IDE. A sawtooth oscillator makes the sound; a filter, an amplitude envelope, and a gain control shape it. Three dials, four touch pads, and MIDI can control the instrument.
-
 ## The sProto board
 
 The sProto is a PCB ready to mount an ESP32 DevKit board to provide a platform for DIY development of electronic musical instruments and other DIY coding projects. It includes headers for the ESP32 DevKit, pins for connecting the ESP32 GPIOs, a DAC and jack socket for audio output, components for TRS MIDI input and output, an SD card slot, three potentiometers, one button, and four multi-use capacitive touch pads.
 
 ## The sProto Template sketch
 
-The template is an starting point for coding the sProto and ESP32 with the Arduino IDE. It uses the [M16](https://github.com/algomusic/M16) audio library and the [MultiControl](https://github.com/algomusic/MultiControl) library for the dials and touch pads. Install both libraries and the ESP32 board package before compiling. Open `sProto_template/sProto_template.ino` in the Arduino IDE; the two `.h` files in the same folder are part of the sketch and appear as additional tabs. Keep all three files together.
+The `sProto_template` sketch is a starting point for coding the sProto and ESP32 with the Arduino IDE. It describes a small monophonic synthesizer that runs on the sProto PCB and an ESP32-S3 DevKit. It can be extended to write your own instrument in the Arduino IDE. A sawtooth oscillator makes the sound; a filter, an amplitude envelope, and a gain control shape it. Three dials, four touch pads, and MIDI can control the instrument.
+
+It uses the [M16](https://github.com/algomusic/M16) audio library and the [MultiControl](https://github.com/algomusic/MultiControl) library for the dials and touch pads. Install both libraries and the ESP32 board package before compiling. Open `sProto_template/sProto_template.ino` in the Arduino IDE; the two `.h` files in the same folder are part of the sketch and appear as additional tabs. Keep all three files together.
 
 ## The three files
 
