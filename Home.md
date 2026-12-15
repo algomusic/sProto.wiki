@@ -1,4 +1,4 @@
-# Getting started with the sProto PCB
+# Getting started with the sProto PCB and Template sketch
 
 ## The sProto board
 
