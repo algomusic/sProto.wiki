@@ -108,6 +108,7 @@ The I2S and MIDI pin numbers above are for the sProto ESP32-S3 PCB. If you use a
 - Operation: use only on a dry, non-conductive surface. Avoid contact with conductive materials, liquids, or extreme temperatures while powered.
 - Handling: disconnect USB power before inserting or removing the DevKit board, SD card, MIDI TRS cables, or headphones. Do not solder, assemble, or modify the board while it is powered.
 - Audio output: set a low volume before connecting headphones or a powered speaker, then raise it gradually to avoid sudden loud signals and hearing damage.
+- MIDI Out: only connect MIDI output to MIDI input on another device; do not connect a MIDI input to the output port.
 
 **Instructions for Safe Use**
 - Handle the sProto by the edges; avoid touching the DevKit's connectors or ICs when powered.
