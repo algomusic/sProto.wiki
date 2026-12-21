@@ -1,8 +1,10 @@
 # Getting started with the sProto PCB and Template sketch
 
 ## The sProto board
+The sProto is a PCB for mounting an ESP32 DevKit board for DIY development of electronic musical instruments and coding projects. It includes headers for the ESP32 DevKit, pins for connecting the ESP32 GPIOs, a DAC and jack socket for audio output, components for TRS MIDI input and output, an SD card slot, three potentiometers, one button, and four multi-use capacitive touch pads.
 
-The sProto is a PCB ready to mount an ESP32 DevKit board to provide a platform for DIY development of electronic musical instruments and other DIY coding projects. It includes headers for the ESP32 DevKit, pins for connecting the ESP32 GPIOs, a DAC and jack socket for audio output, components for TRS MIDI input and output, an SD card slot, three potentiometers, one button, and four multi-use capacitive touch pads.
+## Getting Started with the sProto PCB
+To start programming and developing with the sProto board, you need a 44-pin ESP32-S3 DevKit board with pin headers soldered on. Insert the board into the header sockets of the sProto with the USB connectors facing toward the edge of the sProto. Check that the edge pin configurations between the ESP32-S3 board and the sProto align. Power the DevKit board via USB. The power indicator on the DevKit board should light up, and power will then flow through to the sProto. Upload the sProto_Template sketch using the Arduino IDE and test that user interface controls and input/output ports all work.
 
 ## The sProto Template sketch
 
