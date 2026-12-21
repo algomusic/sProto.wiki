@@ -1,10 +1,12 @@
 # Getting started with the sProto PCB and Template sketch
 
 ## The sProto board
+
 The sProto is a PCB for mounting an ESP32 DevKit board for DIY development of electronic musical instruments and coding projects. It includes headers for the ESP32 DevKit, pins for connecting the ESP32 GPIOs, a DAC and jack socket for audio output, components for TRS MIDI input and output, an SD card slot, three potentiometers, one button, and four multi-use capacitive touch pads.
 
 ## Getting Started with the sProto PCB
-To start programming and developing with the sProto board, you need a 44-pin ESP32-S3 DevKit board with pin headers soldered on. Insert the board into the header sockets of the sProto with the USB connectors facing toward the edge of the sProto. Check that the edge pin configurations between the ESP32-S3 board and the sProto align. Power the DevKit board via USB. The power indicator on the DevKit board should light up, and power will then flow through to the sProto. Upload the sProto_Template sketch using the Arduino IDE and test that user interface controls and input/output ports all work.
+
+To start programming and developing with the sProto board, you need a 44-pin ESP32-S3 DevKit board with pin headers soldered on. Insert the board into the header sockets of the sProto with the USB connectors facing toward the edge of the sProto. Check that the edge pin configurations between the ESP32-S3 board and the sProto align. Power the DevKit board via USB, a power indicator on the DevKit board should light up, and power will then flow through to the sProto. Upload the sProto_Template sketch using the Arduino IDE and test that user interface controls and input/output ports all work.
 
 ## The sProto Template sketch
 
@@ -96,3 +98,19 @@ The template selects `MIDI_THRU_OFF` in `setup()`, so channel messages are not c
 Try changing `osc1.sawGen()` to another oscillator waveform supported by M16, such as sqrGen or triGen, or change the four values in `padOffset` to make a different set of notes. Compile and upload the sketch, then use a dial or pad to hear the result. Make one change at a time so you can tell which line changed the sound.
 
 The I2S and MIDI pin numbers above are for the sProto ESP32-S3 PCB. If you use a different board, check its wiring before changing those pin assignments. A successful compile confirms the code builds; hearing audio and receiving MIDI also require the corresponding hardware connections.
+
+## Warnings and Safety Information
+
+**Warnings**
+- Compatibility: the sProto PCB is designed for use only with a 44-pin ESP32-S3 DevKit board. Other DevKit boards have different pin layouts and may short circuit or be damaged if inserted.
+- Power: power the board only through the USB-C connector on the ESP32-S3 DevKit, using a regulated 5 V USB supply. Do not feed external power into the sProto headers or the DAC at the same time as USB power.
+- Logic levels: the ESP32-S3 GPIOs are 3.3 V and are not 5 V tolerant. Never apply 5 V to a GPIO, the I2S DAC, or the touch pads; use level shifting for any external circuit that runs at 5 V.
+- Operation: use only on a dry, non-conductive surface. Avoid contact with conductive materials, liquids, or extreme temperatures while powered.
+- Handling: disconnect USB power before inserting or removing the DevKit board, SD card, MIDI TRS cables, or headphones. Do not solder, assemble, or modify the board while it is powered.
+- Audio output: set a low volume before connecting headphones or a powered speaker, then raise it gradually to avoid sudden loud signals and hearing damage.
+
+**Instructions for Safe Use**
+- Handle the sProto by the edges; avoid touching the DevKit's connectors or ICs when powered.
+- Keep away from moisture, dust, and strong vibrations.
+- Do not operate in exposed or damp conditions.
+- Unplug the board if it becomes hot, smells of burning, or behaves unexpectedly.
